@@ -101,4 +101,4 @@ export function whatsappLink(text) {
 }
 
 export const pricingText =
-  "Hello, I would like pricing for an international parcel pickup from Chikkabanavara.";
+  "Hello Garudavega Chikkabanavara, I would like to send an international parcel. Please share the rates";

@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { FileText, Gift, Menu, MessageCircle, Phone, Star, X } from "lucide-react";
-import { OFFER_KEY, TAB_KEY, site, whatsappLink } from "../data/site";
+import { OFFER_KEY, TAB_KEY, pricingText, site, whatsappLink } from "../data/site";
 
 const links = [
   { href: "/#why", label: "Why us" },
@@ -193,7 +193,7 @@ export function FloatingActions() {
       label: "WhatsApp",
       icon: MessageCircle,
       className: "bg-gradient-to-r from-[#25D366] to-[#128C7E]",
-      href: whatsappLink(),
+      href: whatsappLink(pricingText),
       external: true,
     },
   ];
